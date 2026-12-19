@@ -1,5 +1,9 @@
 # Çelik birleşim hesabı
 
+### 👉 [Hesaplayıcıyı aç: x-r1.github.io/celik-birlesim-hesabi](https://x-r1.github.io/celik-birlesim-hesabi/)
+
+Bağlantıya tıklaman yeterli; kurulum ya da üyelik gerekmez, telefonda da çalışır.
+
 Tarayıcıda çalışan, tek dosyalık bir çelik birleşim hesaplayıcısı. EN 1993-1-8 (Eurocode 3) veya ÇYTHYE / AISC 360 (YDKT) ile kapasite ve kullanım oranı verir.
 
 ## Sekmeler
@@ -14,7 +18,7 @@ Her sekmede yük kombinasyonları tablosu ve kopyalanabilir bir hesap özeti bul
 
 ## Kullanım
 
-`index.html` dosyasını tarayıcıda aç. Kurulum gerekmez. GitHub Pages açıksa doğrudan sitedeki bağlantıdan da kullanılabilir.
+Yukarıdaki bağlantıdan doğrudan kullanabilirsin. İstersen `index.html` dosyasını indirip tarayıcıda da açabilirsin; kurulum gerekmez.
 
 ## Kapsam dışı
 
